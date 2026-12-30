@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="693" height="23" viewBox="0 0 693 23" fill="#fff" font-size="12" font-family="Verdana,Arial,sans-serif" text-anchor="middle">
+<rect x="0" width="122" height="23" rx="3" fill="#23486a"/><text x="61" y="16">Cadence Virtuoso</text>
+<rect x="127" width="77" height="23" rx="3" fill="#23486a"/><text x="165.5" y="16">SpectreRF</text>
+<rect x="209" width="60" height="23" rx="3" fill="#23486a"/><text x="239" y="16">Calibre</text>
+<rect x="274" width="67" height="23" rx="3" fill="#23486a"/><text x="307.5" y="16">Innovus</text>
+<rect x="346" width="115" height="23" rx="3" fill="#196260"/><text x="403.5" y="16">Altium Designer</text>
+<rect x="466" width="82" height="23" rx="3" fill="#196260"/><text x="507" y="16">Ansys Q3D</text>
+<rect x="553" width="73" height="23" rx="3" fill="#465465"/><text x="589.5" y="16">MATLAB</text>
+<rect x="631" width="62" height="23" rx="3" fill="#465465"/><text x="662" y="16">Python</text>
+</svg>
