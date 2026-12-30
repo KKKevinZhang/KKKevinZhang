@@ -22,7 +22,7 @@ I’m an M.S. student in Electrical and Computer Engineering at UC San Diego. I 
 
 ## Industry experience
 
-<strong>VisionX LLC </strong>· Santa Clara, CA &nbsp; <em>Jun – Aug 2026</em><br>
+<strong>VisionX LLC </strong>· Santa Clara, CA &nbsp; <em>Jun – Sep 2026</em><br>
 <b>Analog/Mixed-Signal IC Design Intern</b><br>
 Designed a <a href="https://github.com/KKKevinZhang/Internship-VNX-_PMIC_LDO">dual-loop LDO ↗</a> with a keep-alive path that maintains 1.8 V while the main regulator is off. Simulated wake-up transients and load steps from 1 µA to 10 mA.
 
@@ -69,7 +69,7 @@ Designed a power network using synchronous buck converters and LDOs, then optimi
 
 ## Education
 
-<strong>University of California, San Diego</strong> &nbsp; <em>Expected Dec 2026</em><br>
+<strong>University of California, San Diego</strong> &nbsp; <em>Expected Mar 2027</em><br>
 M.S. in Electrical and Computer Engineering · Electronic Circuits and Systems
 
 <strong>Southeast University</strong> &nbsp; <em>Jun 2025</em><br>
